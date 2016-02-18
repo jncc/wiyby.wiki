@@ -29,10 +29,10 @@ OS?
 
 Plan
 ----
-Set up dev environments
-Set up new deployment node
-Create a home page in gov.uk style
-Create a mockup search page and a mockup map page
-Create build server to this auto-deploy (team city)
-Get the data, ~1 week investigation / ingestion of spatial data
-Depends on how the data is stored and how it's given to us
+- Set up dev environments
+- Set up new deployment node
+- Create a home page in gov.uk style
+- Create a mockup search page and a mockup map page
+- Create build server to this auto-deploy (team city)
+- Get the data, ~1 week investigation / ingestion of spatial data
+- Depends on how the data is stored and how it's given to us
